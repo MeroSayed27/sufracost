@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+alembic
+pandas
+openpyxl
+pydantic-settings
+python-multipart

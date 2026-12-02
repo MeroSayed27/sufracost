@@ -1,0 +1,5 @@
+"supplier","ingredient","pack_quantity","pack_unit","price","currency","effective_date"
+"Demo Supplier A","Chicken breast","1","kg","185.00","EGP","2026-12-02"
+"Demo Supplier B","Tomato","1","kg","31.50","EGP","2026-12-02"
+"Demo Supplier A","Rice","-1","kg","-42","EGP","2026-99-99"
+"Demo Supplier B","Olive oil","1","box","abc","EURO","2026-12-02"
